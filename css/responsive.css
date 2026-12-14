@@ -1,0 +1,160 @@
+/* ==========================================================================
+   SKILLSWAP — Responsive Breakpoints (Laptop, Tablet, Mobile)
+   ========================================================================== */
+
+@media (max-width: 1380px) {
+  .roll-pill {
+    display: none;
+  }
+
+  .topbar-brand .brand-sub {
+    display: none;
+  }
+
+  .member-caption {
+    max-width: 110px;
+  }
+}
+
+@media (max-width: 1180px) {
+  .marketplace-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .offer-card.is-featured {
+    grid-column: span 2;
+  }
+
+  .mentor-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 960px) {
+  .topbar-nav {
+    display: none;
+  }
+
+  .sidebar-backdrop.is-open {
+    display: block;
+    position: fixed;
+    inset: 0;
+    background: rgba(11, 20, 32, 0.5);
+    z-index: 35;
+  }
+
+  .mobile-only {
+    display: inline-flex !important;
+  }
+
+  .topbar {
+    padding: 0 16px;
+  }
+
+  .roll-pill {
+    display: none;
+  }
+
+  .marketplace-hero {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .hero-stats {
+    width: 100%;
+    flex-wrap: wrap;
+  }
+
+  .wallet-summary-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 680px) {
+  .main-content {
+    padding: 18px 14px 86px;
+  }
+
+  .marketplace-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .offer-card.is-featured {
+    grid-column: span 1;
+  }
+
+  .member-caption {
+    display: none;
+  }
+
+  .credit-pill-unit {
+    display: none;
+  }
+
+  .topbar-subtitle {
+    display: none;
+  }
+
+  .session-card,
+  .mentor-booking-item,
+  .mentor-offer-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .session-actions {
+    width: 100%;
+    justify-content: flex-end;
+  }
+
+  .form-row-2,
+  .slot-builder-row,
+  .slots-grid,
+  .offer-detail-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .mobile-bottom-nav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 35;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    background: var(--bg-surface);
+    border-top: 1px solid var(--border-light);
+    padding: 6px 4px;
+    box-shadow: 0 -4px 16px rgba(16, 28, 44, 0.06);
+  }
+
+  .mobile-nav-btn {
+    border: none;
+    background: transparent;
+    color: var(--text-muted);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3px;
+    padding: 6px 4px;
+    font-size: 0.72rem;
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  .mobile-nav-btn svg {
+    width: 20px;
+    height: 20px;
+  }
+
+  .mobile-nav-btn.active {
+    color: var(--emerald-600);
+  }
+
+  .toast-container {
+    left: 14px;
+    right: 14px;
+    bottom: 74px;
+    max-width: none;
+  }
+}
